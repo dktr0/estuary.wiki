@@ -1,0 +1,1 @@
+This wiki page shows the basic steps to build Estuary on a cloud server. For this wiki tutorial, I will be using Digital Ocean (https://www.digitalocean.com/).
