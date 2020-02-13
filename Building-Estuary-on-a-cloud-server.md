@@ -1,6 +1,6 @@
 This wiki page shows the basic steps to build Estuary on a cloud server. For this wiki tutorial, I will be using Digital Ocean (https://www.digitalocean.com/). 
 
-## Why would I want to build Estuary on a cloud server?
+## Why building Estuary on a cloud server?
 
 Estuary is always available at estuary.mcmaster.ca, but there could be some circumstances where having Estuary deployed on a cloud server could be useful. For example:
 
