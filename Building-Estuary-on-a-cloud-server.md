@@ -20,10 +20,15 @@ Digital Ocean is a cloud service provider that allows you to use a virtual compu
 <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/create-project-screen.png" width=80%>
 
 4) After clicking "Create project", you'll be taken to the "Move sources" screen, just click "skip for now".
-5) Now you'll be asked to build a "droplet", that is a Linux-based virtual machine. Click "Get started with a Droplet".
-6) Here you have to select the virtual machine's characteristics. Select Ubuntu for the OS and $10 "standard" plan (Selecting a lower cost plan will allow you to increase the memory anytime and decrease it up to the one provided by the $10 plan).
+5) Now you'll be asked to build a "droplet", that is a Linux-based virtual computer. Click "Get started with a Droplet".
+6) Here you have to select the virtual computer's characteristics. Select Ubuntu for the OS and $10 "standard" plan (Selecting a lower cost plan will allow you to increase the memory anytime and decrease it up to the one provided by the $10 plan).
 
 <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/os-characteristics.png" width=80%>
+
+7) If you scroll down you'll see more customization options but for now, just go to the bottom of the page and click "Create droplet". Here is a link that describes the droplet customization in detail: https://www.digitalocean.com/docs/droplets/how-to/create/
+
+<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/host-name.png" width=80%>
+
 
 
  
