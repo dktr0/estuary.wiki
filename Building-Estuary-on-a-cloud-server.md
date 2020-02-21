@@ -9,7 +9,7 @@ Estuary is always available at estuary.mcmaster.ca, but there could be some circ
 
 ## Why use a paid cloud service?
 
-Digital Ocean is a cloud service provider that allows you to use a virtual computer with a Linux-based OS. Although using a private service might not go with the Free/Libre Open Source "spirit" of Estuary, I found it useful when you don't have an old computer to set up a home server for free. Cloud servers also allow you to increase/decrease the virtual computer memory supporting more people to get connected to your own Estuary's version. Anyways, I usually pay around between $10-15 per month (also, Digital Ocean charges you by the hour so you can use only for a day or less without being charged for all the month).
+Digital Ocean is a cloud service provider that allows you to use a virtual computer with a Linux-based OS. Although using a private service might not go with the Free/Libre Open Source "spirit" of Estuary, I found it useful when you're unsure about setting up a free home server. Cloud servers also allow you to increase/decrease the virtual computer memory supporting more people to get connected to your own Estuary's version. Anyways, I usually pay around between $10-15 per month (also, Digital Ocean charges you by the hour so you can use only for a day or less without being charged for all the month).
 
 ## Setting up the virtual computer 
 
