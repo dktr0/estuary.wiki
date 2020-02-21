@@ -1,4 +1,4 @@
-This wiki page shows the basic steps to build Estuary on a cloud server. For this wiki tutorial, I will be using Digital Ocean (https://www.digitalocean.com/). 
+This wiki page shows the basic steps to build Estuary on a cloud server. For this wiki tutorial, I will be using Digital Ocean (https://www.digitalocean.com/) and Ubuntu 18.04. 
 
 ## Why building Estuary on a cloud server?
 
@@ -7,8 +7,18 @@ Estuary is always available at estuary.mcmaster.ca, but there could be some circ
 1) If you are making last-minute tweaks to your forked version of Estuary and can't wait for Dktr0's to accept your pull request. This has happened to me, especially when teaching workshops where people were developing their own languages.
 2) If you are developing an installation with Estuary and want to have full control over the aesthetics of the interface and its resources.
 
-## Why using Digital Ocean?
+## Why use a paid cloud service?
 
+Digital Ocean is a cloud service provider that allows you to use a virtual computer with a Linux-based OS. Although using a private service might not go with the Free/Libre Open Source "spirit" of Estuary, I found it useful when you don't have an old computer to set up a home server for free. Cloud servers also allow you to increase/decrease the virtual computer memory supporting more people to get connected to your own Estuary's version. Anyways, I usually pay around between $10-15 CAD per month (also, Digital Ocean charges you by the hour so you can use only for a day or less without being charged for all the month).
+
+## Setting up the virtual computer 
+
+1) Make an account in Digital Ocean and log in.
+2) Once you're logged in go to the left menu and click Projects -> New Project.
+3) You'll be taken to a "Create project" screen where you have to fill the name, description, and the purpose of your project. 
+
+<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/create-project-screen.png" width=80%>
+ 
 
  
 
