@@ -29,11 +29,13 @@ Digital Ocean is a cloud service provider that allows you to use a virtual compu
 
 <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/host-name.png" width=80%>
 
+## Setting up the root user 
 
-##Setting up the root user 
+
+## Setting up a sudo user
 
 
-##Setting up a sudo user
+## Building Estuary
 
 
  
