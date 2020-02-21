@@ -31,8 +31,19 @@ Digital Ocean is a cloud service provider that allows you to use a virtual compu
 
 ## Setting up the root user 
 
+1) Click on the three dots to the right of your newly created droplet.
+2) Click "Access console" from the dropdown menu.
+
+<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/host-name.png" width=80%>
+
+3) Once in the console, type "root" to log in, then copy the default password sent to your email by Digital Ocean and paste it onto the terminal. Customize your password when you're be prompted to change the password.
+
+<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/host-name.png" width=80%>
 
 ## Setting up a sudo user
+
+Estuary requires you to install Nix (https://nixos.org/nix/). You'll need to create a sudo user to install Nix, though, as installing it as root is not supported by the Nix's default script. <br>
+In the console type `adduser` and a username right after.
 
 
 ## Building Estuary
