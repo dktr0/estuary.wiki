@@ -9,7 +9,7 @@ Estuary is always available at estuary.mcmaster.ca, but there could be some circ
 
 ## Why use a paid cloud service?
 
-Digital Ocean is a cloud service provider that allows you to use a virtual computer with a Linux-based OS. Although using a private service might not go with the Free/Libre Open Source "spirit" of Estuary, I found it useful when you don't have an old computer to set up a home server for free. Cloud servers also allow you to increase/decrease the virtual computer memory supporting more people to get connected to your own Estuary's version. Anyways, I usually pay around between $10-15 CAD per month (also, Digital Ocean charges you by the hour so you can use only for a day or less without being charged for all the month).
+Digital Ocean is a cloud service provider that allows you to use a virtual computer with a Linux-based OS. Although using a private service might not go with the Free/Libre Open Source "spirit" of Estuary, I found it useful when you don't have an old computer to set up a home server for free. Cloud servers also allow you to increase/decrease the virtual computer memory supporting more people to get connected to your own Estuary's version. Anyways, I usually pay around between $10-15 per month (also, Digital Ocean charges you by the hour so you can use only for a day or less without being charged for all the month).
 
 ## Setting up the virtual computer 
 
@@ -18,7 +18,12 @@ Digital Ocean is a cloud service provider that allows you to use a virtual compu
 3) You'll be taken to a "Create project" screen where you have to fill the name, description, and the purpose of your project. 
 
 <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/create-project-screen.png" width=80%>
- 
+
+4) After clicking "Create project", you'll be taken to the "Move sources" screen, just click "skip for now".
+5) Now you'll be asked to build a "droplet", that is a Linux-based virtual machine. Click "Get started with a Droplet".
+6) Here you have to select the virtual machine's characteristics. Select Ubuntu for the OS and $10 "standard" plan (Selecting a lower cost plan will allow you to increase the memory anytime and decrease it up to the one provided by the $10 plan).
+
+<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/os-characteristics.png" width=80%>
+
 
  
-
