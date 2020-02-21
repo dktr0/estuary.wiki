@@ -51,7 +51,7 @@ Estuary requires you to install Nix (https://nixos.org/nix/). You'll need to cre
 2) Set up your new user’s password and follow the prompts to set the user’s information. 
 4) Type `usermod -aG sudo` and the new username to add the user to the sudo group (this will give you administrator access to install Nix and Estuary). 
 
-<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/add-user-name-to-sudo.png" width=80%>
+<img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/add-user-name-to-sudo.png" width=50%>
 
 
 ## Building Estuary
