@@ -40,7 +40,7 @@ Digital Ocean is a cloud service provider that allows you to use a virtual compu
 
 ## Setting up a sudo user
 
-Estuary requires you to install Nix (https://nixos.org/nix/). You'll need to create a sudo user to install Nix, though, as installing it as root is not supported by the Nix's default script. Do the following: <br>
+Estuary requires you to install Nix (https://nixos.org/nix/). You'll need to create a sudo user to install Nix as installing it as "root" is not supported by the Nix's default script. Do the following: <br>
 
 1) In the console type `adduser` and a username right after. Like this:
 
@@ -54,5 +54,9 @@ Estuary requires you to install Nix (https://nixos.org/nix/). You'll need to cre
 
 ## Building Estuary
 
+Still in the droplet's console do the following:
 
- 
+1) Switch from root to your user by typing `su -` and your username.
+ <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/switch-to-my-user.png" width=50%>
+2) Install Nix by typing `curl https://nixos.org/nix/install | sh`.
+3) 
