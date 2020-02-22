@@ -58,5 +58,6 @@ Still in the droplet's console do the following:
 
 1) Switch from root to your user by typing `su -` and your username.
  <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/switch-to-my-user.png" width=50%>
+
 2) Install Nix by typing `curl https://nixos.org/nix/install | sh`
-3) 
+3) Once Nix is installed, reboot the virtual computer by typing `sudo reboot`
