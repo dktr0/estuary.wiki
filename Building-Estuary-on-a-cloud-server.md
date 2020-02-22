@@ -73,7 +73,7 @@ Still in the droplet's console do the following:
 
 2) Install make by typing `sudo apt install make`.
 
-3) There are different ways of installing Estuary (https://github.com/dktr0/estuary/blob/master/BUILDING.md), but I usually do it the following way (type them once at a time): <br>
+3) There are different ways of building Estuary (https://github.com/dktr0/estuary/blob/master/BUILDING.md), but I usually do it the following way (type them once at a time): 
    `cd estuary` `make fullBuild` `make selfCertificates` `make runServer`
 
 
