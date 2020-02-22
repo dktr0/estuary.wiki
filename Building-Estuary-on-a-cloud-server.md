@@ -52,7 +52,7 @@ Estuary requires you to install Nix (https://nixos.org/nix/). You'll need to cre
 <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/add-user-name-to-sudo.png" width=40%>
 
 
-## Building Estuary
+## Installing Nix
 
 Still in the droplet's console do the following:
 
@@ -61,6 +61,30 @@ Still in the droplet's console do the following:
 
 2) Install Nix by typing `curl https://nixos.org/nix/install | sh`
 3) Reboot the virtual computer by typing `sudo reboot` to update the path to Nix.
-4) Once it is rebooted switch back to your user and type `which nix` to confirm that Nix is in the virtual computer's path. If the console returns a path to Nix, you're good to continue.
+4) Once it is rebooted switch back to your user and type `which nix` to confirm that Nix is in the virtual computer's path. If the console returns a path to Nix, you're good to go!
 
- <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/which-nix.png" width=50%>
+ <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/which-nix.png" width=40%>
+
+## Building Estuary
+
+1) Clone your forked version of Estuary into your virtual machine.
+
+ <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/which-nix.png" width=40%>
+
+2) Install make by typing `sudo apt install make`.
+
+3) There are different ways of installing Estuary (see https://github.com/dktr0/estuary/blob/master/BUILDING.md), but usually, I type the following: 
+   `cd estuary` 
+   `make fullBuild`
+   `make selfCertificates`
+   `make runServer`
+
+
+
+
+    
+
+
+
+
+ 
