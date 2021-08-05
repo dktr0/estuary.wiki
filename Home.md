@@ -34,7 +34,7 @@ There is a script in the top folder of the Estuary github repository called gene
 
 ```
 cd ~/mySampleBank
-~/Estuary/generateAudioResources . > resources.json
+~/Estuary/generateAudioResources.sh . > resources.json
 ```
 
 After that ~/mySampleBank should have a new file called resources.json in it. You can check it out with a text editor to verify it makes sense, then commit it to your gh-pages repository. You should then be able to use the !reslist command (see above) to add that whole bank all in one go.
