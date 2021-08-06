@@ -12,7 +12,7 @@ First of all, any media files to be added (whether in Solo or Collaborative mode
 
 To add an individual sound (available through a CORS-compliant web server), do this at the Estuary terminal (replacing nameOfSampleBank with the sample bank you want the sound to be available through, and replacing 0 with the number/position you want that sound to occupy in that bank): !insertsound "https://complete-url-to-sound.wav" nameOfSampleBank 0
 
-To see the "resource operations" that have been added your Solo window or Collaborative ensemble, do this at the terminal: !showresources
+To see the "resource operations" that have been added to your Solo window or Collaborative ensemble, do this at the terminal: !showresources
 
 If you do that, in a new ensemble or Solo window, you'll see just one item that says: reslist "samples/resources.json"
 
