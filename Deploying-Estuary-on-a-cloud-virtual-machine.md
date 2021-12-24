@@ -59,7 +59,7 @@ Still in the droplet's console do the following:
 1) Switch from root to your user by typing `su -` and your username.
  <img src="https://github.com/luisnavarrodelangel/estuary-wiki-images/blob/master/switch-to-my-user.png" width=50%>
 
-2) Install Nix by typing `curl https://nixos.org/nix/install | sh`
+2) Install Nix by typing `curl -L https://nixos.org/nix/install | sh`
 3) Reboot the virtual computer by typing `sudo reboot` to update the path to Nix.
 4) Once it is rebooted switch back to your user and type `which nix` to confirm that Nix is in the virtual computer's path. If the console returns a path to Nix, you're good to go!
 
