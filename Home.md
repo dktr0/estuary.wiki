@@ -12,7 +12,7 @@ By default, estuary.mcmaster.ca is currently providing the union of the Dirt-sam
 
 VCSL library (CC0), formatted for Estuary by Carl Testa: https://carltesta.github.io/vcsl_for_estuary/resources.json
 
-tahti library (CC0, formatted for Estuary by Carl Testa: https://carltesta.github.io/tahti_for_estuary/resources.json
+Tahti library (Boost Software License 1.0), formatted for Estuary by Carl Testa: https://carltesta.github.io/tahti_for_estuary/resources.json
 
 From the Cybernetic Orchestra (CC0): https://dktr0.github.io/cybernetic-samples/sounds/sounds.json
 
