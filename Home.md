@@ -6,6 +6,17 @@ This Wiki is only for emerging documentation that will eventually migrate to bei
 
 Please feel free to ask questions on the Estuary Discord server (invite link visible in the main Estuary server at https://estuary.mcmaster.ca).
 
+## List of "reslists" (aka "sample libraries") that can be added on the fly
+
+By default, estuary.mcmaster.ca is currently providing the union of the Dirt-samples and estuary-samples repositories as available audio resources. Numerous other sample libraries exist, and can be added "on the fly" to an Estuary ensemble or solo setting, using the terminal. To add the resources from a particular library (a "reslist") to an ensemble, enter !reslist followed by the appropriate URL in quotation marks at the terminal. For example: ```!reslist "https://dktr0.github.io/cybernetic-samples/sounds/sounds.json"```
+
+VCSL library (CC0), formatted for Estuary by Carl Testa: https://carltesta.github.io/vcsl_for_estuary/resources.json
+
+tahti library (CC0, formatted for Estuary by Carl Testa: https://carltesta.github.io/tahti_for_estuary/resources.json
+
+From the Cybernetic Orchestra (CC0): https://dktr0.github.io/cybernetic-samples/sounds/sounds.json
+
+
 ## Adding sound files to Estuary/WebDirt on the fly (early August 2021)
 
 First of all, any media files to be added (whether in Solo or Collaborative mode) must be available through a CORS-compliant web server. The easiest known way to do this is to make a gh-pages site on a GitHub repository, and commit your files there.
