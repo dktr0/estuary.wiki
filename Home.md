@@ -10,11 +10,13 @@ Please feel free to ask questions on the Estuary Discord server (invite link vis
 
 By default, estuary.mcmaster.ca is currently providing the union of the Dirt-samples and estuary-samples repositories as available audio resources. Numerous other sample libraries exist, and can be added "on the fly" to an Estuary ensemble or solo setting, using the terminal. To add the resources from a particular library (a "reslist") to an ensemble, enter !reslist followed by the appropriate URL in quotation marks at the terminal. For example: ```!reslist "https://dktr0.github.io/cybernetic-samples/sounds/sounds.json"```
 
-VCSL library (CC0), formatted for Estuary by Carl Testa: https://carltesta.github.io/vcsl_for_estuary/resources.json
+VCSL library (license: CC0), formatted for Estuary by Carl Testa: https://carltesta.github.io/vcsl_for_estuary/resources.json
 
-Tahti library (Boost Software License 1.0), formatted for Estuary by Carl Testa: https://carltesta.github.io/tahti_for_estuary/resources.json
+Tahti library (license: Boost Software License 1.0), formatted for Estuary by Carl Testa: https://carltesta.github.io/tahti_for_estuary/resources.json
 
-From the Cybernetic Orchestra (CC0): https://dktr0.github.io/cybernetic-samples/sounds/sounds.json
+From the Cybernetic Orchestra (license: CC0): https://dktr0.github.io/cybernetic-samples/sounds/sounds.json
+
+From UPLorc (license: CC0): https://djmelan3.github.io/UPLOrc-samples/resources.json
 
 
 ## Adding sound files to Estuary/WebDirt on the fly (early August 2021)
