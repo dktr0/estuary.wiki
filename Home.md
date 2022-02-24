@@ -8,7 +8,7 @@ Please feel free to ask questions on the Estuary Discord server (invite link vis
 
 ## List of "reslists" (aka "sample libraries") that can be added on the fly
 
-By default, estuary.mcmaster.ca is currently providing the union of the Dirt-samples and estuary-samples repositories as available audio resources. Numerous other sample libraries exist, and can be added "on the fly" to an Estuary ensemble or solo setting, using the terminal. To add the resources from a particular library (a "reslist") to an ensemble, enter !reslist followed by the appropriate URL in quotation marks at the terminal. For example: ```!reslist "https://dktr0.github.io/cybernetic-samples/sounds/sounds.json"```
+By default, estuary.mcmaster.ca is currently providing the union of the Dirt-samples and estuary-samples repositories as available audio resources. Numerous other sample libraries exist, and can be added "on the fly" to an Estuary ensemble or solo setting, using the terminal. To add the resources from a particular library (a "reslist") to an ensemble, enter !reslist followed by the appropriate URL in quotation marks at the terminal (see also the more detailed instructions in the next section). For example: ```!reslist "https://dktr0.github.io/cybernetic-samples/sounds/sounds.json"```
 
 VCSL library (license: CC0), formatted for Estuary by Carl Testa: https://carltesta.github.io/vcsl_for_estuary/resources.json
 
