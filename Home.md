@@ -16,7 +16,7 @@ Tahti library (license: Boost Software License 1.0), formatted for Estuary by Ca
 
 From the Cybernetic Orchestra (license: CC0): https://dktr0.github.io/cybernetic-samples/sounds/sounds.json
 
-From UPLorc (license: CC0): https://djmelan3.github.io/UPLOrc-samples/resources.json
+From UPLorc - the University of Pretoria Laptop Orchestra (license: CC0): https://djmelan3.github.io/UPLOrc-samples/resources.json
 
 
 ## Adding sound files to Estuary/WebDirt on the fly (early August 2021)
