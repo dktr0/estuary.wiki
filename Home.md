@@ -19,7 +19,7 @@ From the Cybernetic Orchestra (license: CC0): https://dktr0.github.io/cybernetic
 From UPLorc - the University of Pretoria Laptop Orchestra (license: CC0): https://djmelan3.github.io/UPLOrc-samples/resources.json
 
 
-## Adding sound files to Estuary/WebDirt on the fly (early August 2021)
+## Adding sound files to Estuary/WebDirt on the fly
 
 First of all, any media files to be added (whether in Solo or Collaborative mode) must be available through a CORS-compliant web server. The easiest known way to do this is to make a gh-pages site on a GitHub repository, and commit your files there.
 
