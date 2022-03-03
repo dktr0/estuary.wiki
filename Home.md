@@ -18,6 +18,7 @@ From the Cybernetic Orchestra (license: CC0): https://dktr0.github.io/cybernetic
 
 From UPLorc - the University of Pretoria Laptop Orchestra (license: CC0): https://djmelan3.github.io/UPLOrc-samples/resources.json
 
+From Gamelan Naga Mas (license: CCO): https://tedthetrumpet.github.io/testpage/nmsamples/resources.json
 
 ## Adding sound files to Estuary/WebDirt on the fly
 
