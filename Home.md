@@ -67,7 +67,7 @@ Here's a rough list of steps to do this - note that this is relatively difficult
 
 -Install stack. version 2.9.3 is known to work (but your mileage may vary). You can verify that is installed with this at a terminal: ```stack --version```
 
--Clone the dev branch of the estuary repository (or if you already have it, from within that folder pull updates from git). For example: ```git clone https://github.com/dktr0/Estuary dev```
+-Clone the dev branch of the estuary repository (or if you already have it, from within that folder pull updates from git). For example: ```git clone https://github.com/dktr0/Estuary```
 
 -Check you have "make" installed and install it somehow if you don't. version 3.8.2 is known to work (probably any version is fine for this one): ```make --version```
 
