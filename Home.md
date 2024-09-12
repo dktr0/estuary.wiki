@@ -56,3 +56,16 @@ After that ~/mySampleBank should have a new file called resources.json in it. Yo
 To completely erase the defaults (ie. in the current window or ensemble), you can do this in a terminal (note that you will have no samples available until you add something back...): !clearresources
 
 To restore the default resource operations, you can do this in a terminal: !defaultresources
+
+## Running your own Estuary server
+
+Most users do NOT need to build and run their own Estuary server, and can simply use the server that is always available at estuary.mcmaster.ca. As the estuary.mcmaster.ca is maintained by the principal developer of Estuary (David Ogborn) with a very close knowledge of the issues and challenges involved, that server will almost invariably be the most up-to-date with improvements to the underlying software, is being served by a research and high performance computing cluster at McMaster that provides high up-time and availability, and represents a useful and easy to remember "gathering point" for people "using this stuff".
+
+Probably the most obvious example of a scenario where it might indeed be desirable to build, configure and run your own Estuary server, is the case of performance or workshops in venues where the public Internet is not available or unreliable.  Another example might be sessions where all of the networked participants are located on the other side of the world from McMaster AND the extra latency in collaborative editing becomes noticeable (note: it doesn't always become noticeable, and this latency has no effect on the quality of rendering audiovisual results by the platform).
+
+Here's a rough list of steps to do this - note that this is relatively difficult software to build and the likelihood of encountering problems due to different operating systems and versions is not close to zero:
+
+-Install stack. version 2.9.3 is known to work (but your mileage may vary). You can verify that is installed with this at a terminal: ```stack --version```
+
+
+
