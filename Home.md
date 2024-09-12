@@ -88,3 +88,9 @@ Here's a rough list of steps to do this - note that this is relatively difficult
 -Download a pre-built Estuary client using the curlReleaseClient.sh script and the numeric identifier of the most recent Estuary release from here https://github.com/dktr0/estuary/releases - currently (12 Sept 2024) that number is 20240516 and so that would look like this: ```./curlReleaseClient.sh 20240516```
 
 -Run the Estuary server by changing into staging and running it, the first argument after the name of the Estuary server executable will be the moderator password and the second argument will be the community password: ```cd staging && sudo ./EstuaryServer moderator community +RTS -N -RTS```
+
+-You can test your local server by connecting to it from the same machine in your browser: ```https://127.0.0.1```
+
+-Other machines will have to use your actual address on the local network, not 127.0.0.1 (which would refer to themselves)
+
+-Note that this procedure does NOT account for exolangs (e.g. LocoMotion, soon Punctual, etc) that published at Internet locations. To use them in an offline/private network, one would have to download their .js code separately and stage it as part of the server (that's not in these instructions yet...)
