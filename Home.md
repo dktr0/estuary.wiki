@@ -61,11 +61,30 @@ To restore the default resource operations, you can do this in a terminal: !defa
 
 Most users do NOT need to build and run their own Estuary server, and can simply use the server that is always available at estuary.mcmaster.ca. As the estuary.mcmaster.ca is maintained by the principal developer of Estuary (David Ogborn) with a very close knowledge of the issues and challenges involved, that server will almost invariably be the most up-to-date with improvements to the underlying software, is being served by a research and high performance computing cluster at McMaster that provides high up-time and availability, and represents a useful and easy to remember "gathering point" for people "using this stuff".
 
-Probably the most obvious example of a scenario where it might indeed be desirable to build, configure and run your own Estuary server, is the case of performance or workshops in venues where the public Internet is not available or unreliable.  Another example might be sessions where all of the networked participants are located on the other side of the world from McMaster AND the extra latency in collaborative editing becomes noticeable (note: it doesn't always become noticeable, and this latency has no effect on the quality of rendering audiovisual results by the platform).
+Probably the most obvious example of a scenario where it might indeed be desirable to build, configure and run your own Estuary server, is the case of performance or workshops in venues where the public Internet is not available or unreliable.  Another example might be sessions where all of the networked participants are located on the other side of the world from McMaster AND the extra latency in collaborative editing becomes noticeable (note: (1) it doesn't always become noticeable, (2) may have more to do with the nature of the internet connections between there and McMaster than the absolute physical distance, and (3) this latency has no effect on the quality of rendering audiovisual results by the platform).
 
 Here's a rough list of steps to do this - note that this is relatively difficult software to build and the likelihood of encountering problems due to different operating systems and versions is not close to zero:
 
 -Install stack. version 2.9.3 is known to work (but your mileage may vary). You can verify that is installed with this at a terminal: ```stack --version```
 
+-Clone the dev branch of the estuary repository (or if you already have it, from within that folder pull updates from git). For example: ```git clone https://github.com/dktr0/Estuary dev```
 
+-Check you have "make" installed and install it somehow if you don't. version 3.8.2 is known to work (probably any version is fine for this one): ```make --version```
 
+-Change into the folder you cloned from git, for example: ```cd Estuary```
+
+-Tell stack to build the server (this could take a while the first time): ```make stackBuildServer```
+
+-Make a standard collection of samples. Here's how to get the Dirt-Samples library: ```make downloadDirtSamples```
+
+-Generate an Estuary resources file for the sample collection: ```make generateDefaultAudioResources```
+
+-Verify that openssl is installed, install it if not: ```openssl version```
+
+-Use openssl to generate self-signed certificates (note that users will get a security warning when connecting to the server that is using self-signed certificates): ```make selfCertificates```
+
+-Stage the estuary server: ```make stackStageServer```
+
+-Download a pre-built Estuary client using the curlReleaseClient.sh script and the numeric identifier of the most recent Estuary release from here https://github.com/dktr0/estuary/releases - currently (12 Sept 2024) that number is 20240516 and so that would look like this: ```./curlReleaseClient.sh 20240516```
+
+-Run the Estuary server by changing into staging and running it, the first argument after the name of the Estuary server executable will be the moderator password and the second argument will be the community password: ```cd staging && sudo ./EstuaryServer moderator community +RTS -N -RTS```
