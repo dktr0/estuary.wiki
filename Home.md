@@ -94,3 +94,298 @@ Here's a rough list of steps to do this - note that this is relatively difficult
 -Other machines will have to use your actual address on the local network, not 127.0.0.1 (which would refer to themselves)
 
 -Note that this procedure does NOT account for exolangs (e.g. LocoMotion, soon Punctual, etc) that published at Internet locations. To use them in an offline/private network, one would have to download their .js code separately and stage it as part of the server (that's not in these instructions yet...)
+
+
+
+irand
+rand
+perlin
+silence
+sine
+saw
+isaw
+tri
+square
+cosine
+
+envEq
+envEqR
+envL
+envLR
+
+layer
+spreadf
+ghost
+silent
+perlin2
+brak
+rev
+palindrome
+stretch
+loopFirst
+degrade
+arpeggiate
+trigger
+run
+listToPat
+choose
+cycleChoose
+stack
+fastcat
+fastCat
+slowcat
+slowCat
+cat
+randcat
+wrandcat
+s
+sound
+vowel
+cut
+ascii
+binary
+up
+n
+note
+speed
+pan
+shape
+gain
+overgain
+overshape
+accelerate
+bandf
+bandq
+begin
+crush
+legato
+cutoff
+delayfeedback
+delaytime
+delay
+end
+hcutoff
+hresonance
+resonance
+loop
+coarse
+nudge
+sseqs
+perlinWith
+inv
+wchoose
+timeCat
+timecat
+cF_
+cF0
+perlin2With
+interlace
+overlay
+append
+slowAppend
+slowappend
+fastAppend
+fastappend
+#
+|>|
+|>
+>|
+|<|
+|<
+<|
+|+|
+|+
++|
+|-|
+|-
+-|
+|*|
+|*
+*|
+|%|
+|%
+%|
+|/|
+|/
+/|
+|**
+**|
+|**|
+rotL
+rotR
+binaryN
+compress
+zoom
+compressTo
+samples
+fast
+fastGap
+density
+slow
+trunc
+densityGap
+sparsity
+linger
+segment
+discretise
+timeLoop
+swing
+<~
+~>
+ply
+iter
+iter'
+substruct'
+slowstripe
+shuffle
+scramble
+repeatCycles
+stripe
+rot
+degradeBy
+unDegradeBy
+mask
+struct
+substruct
+jux'
+juxcut'
+distrib
+spaceOut
+chop
+striate
+gap
+randslice
+spin
+hurry
+loopAt
+jux
+juxcut
+jux4
+sometimes
+often
+rarely
+almostNever
+almostAlways
+never
+always
+superimpose
+someCycles
+pF
+pN
+pI
+pS
+select
+squeeze
+scale
+toScale
+arp
+chooseBy
+wchooseBy
+sseq
+sseq'
+quantise
+cF
+range
+slice
+splice
+chew
+bite
+playFor
+swingBy
+wedge
+sew
+while
+euclid
+euclidInv
+degradeOverBy
+spread
+slowspread
+fastspread
+spreadChoose
+spreadr
+stitch
+striate'
+striateBy
+off
+plyWith
+inside
+outside
+every
+plyWith
+chunk
+chunk'
+sometimesBy
+someCyclesBy
+plyWith
+juxBy
+fix
+unfix
+foldEvery
+within
+fit
+pickF
+weave
+weaveWith
+selectF
+lindenmayer
+rangex
+stutter
+euclidFull
+stut
+echo
+every'
+stutWith
+echoWith
+whenmod
+contrast
+fit'
+[ "major",
+         "aug",
+         "six",
+         "sixNine",
+         "major7",
+         "major9",
+         "add9",
+         "major11",
+         "add11",
+         "major13",
+         "add13",
+         "dom7",
+         "dom9",
+         "dom11",
+         "dom13",
+         "sevenFlat5",
+         "sevenSharp5",
+         "sevenFlat9",
+         "nine",
+         "eleven",
+         "thirteen",
+         "minor",
+         "diminished",
+         "minorSharp5",
+         "minor6",
+         "minorSixNine",
+         "minor7flat5",
+         "minor7",
+         "minor7sharp5",
+         "minor7flat9",
+         "minor7sharp9",
+         "diminished7",
+         "minor9",
+         "minor11",
+         "minor13",
+         "one",
+         "five",
+         "sus2",
+         "sus4",
+         "sevenSus2",
+         "sevenSus4",
+         "nineSus4",
+         "sevenFlat10",
+         "nineSharp5",
+         "minor9sharp5",
+         "sevenSharp5flat9",
+         "minor7sharp5flat9",
+         "elevenSharp",
+         "minor11sharp"
+       ]
